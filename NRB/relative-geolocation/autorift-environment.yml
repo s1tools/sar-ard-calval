@@ -1,0 +1,10 @@
+name: autorift-test
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - rasterio
+  - matplotlib
+  - scipy
+  - autorift
+  - ipykernel

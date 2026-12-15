@@ -1,0 +1,29 @@
+# Adapted from environment.yml of KARIOS (https://github.com/telespazio-tim/karios),
+# Copyright 2025 Telespazio France, licensed under the Apache License, Version 2.0.
+# Modified: environment renamed; matplotlib-base pinned to 3.9;
+# removed rasterio and click conda pins; added the pip installation of KARIOS at a pinned
+# commit and pinned pip packages (affine, numpy, rasterio, tqdm, asf_search, dem_stitcher,
+# ipykernel).
+
+name: karios-test
+channels:
+  - conda-forge
+dependencies:
+  - pip
+  - gdal=3.8.*
+  - matplotlib-base=3.9.*
+  - opencv=4.8.*
+  - pandas=2.1.*
+  - python=3.12
+  - scikit-image=0.24.*
+  - rich-click=1.8.*
+  
+  - pip: 
+      - git+https://github.com/telespazio-tim/karios.git@e61d312eac996f22e4b3eaa69dddde08138aeccf
+  - affine==3.0.1
+  - numpy==1.26.4
+  - rasterio==1.3.9
+  - tqdm==4.70.1
+  - asf_search==14.1.0
+  - dem_stitcher==3.2.0
+  - ipykernel
