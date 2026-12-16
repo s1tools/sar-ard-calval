@@ -1,0 +1,31 @@
+# Adapted from environment.yml of KARIOS (https://github.com/telespazio-tim/karios),
+# Copyright 2025 Telespazio France, licensed under the Apache License, Version 2.0.
+# Modified: environment renamed; numpy, matplotlib-base and rasterio pinned;
+# added affine, tqdm, ipykernel, pytest, scipy and h5py; added the pip installation of
+# KARIOS v3.0.0 and asf_search.
+
+name: karios3-test
+channels:
+  - conda-forge
+dependencies:
+  - pip
+  - python=3.12
+  - gdal=3.8.*
+  - rasterio=1.3.*
+  - numpy=1.26.*
+  - pandas=2.1.*
+  - matplotlib-base=3.9.*
+  - opencv=4.8.*
+  - scikit-image=0.24.*
+  - rich-click=1.8.*
+  - click=8.1.*
+  - affine
+  - tqdm
+  - ipykernel
+  - pytest
+  - scipy
+  - h5py
+
+  - pip:
+      - git+https://github.com/telespazio-tim/karios.git@v3.0.0
+      - asf_search==14.1.0

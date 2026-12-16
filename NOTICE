@@ -1,0 +1,31 @@
+sar-ard-calval
+
+This product includes code adapted from EOS-SAR
+(https://github.com/Kayrros/eos-sar), licensed under the Apache License,
+Version 2.0:
+
+    Copyright © 2020–2026 Kayrros
+    Copyright © 2020–2026 Centre Borelli
+
+    This product includes software developed at Kayrros
+    (https://www.kayrros.com/).
+    This product includes software developed at Centre Borelli
+    (https://centreborelli.ens-paris-saclay.fr).
+
+    Adapted in: CSLC_GSLC/phase_discontinuities/metadata.py (from
+    Sentinel1Doppler, src/eos/products/sentinel1/doppler_info.py) and
+    CSLC_GSLC/phase_discontinuities/coherence.py (from
+    src/eos/sar/coherence.py).
+
+This product also includes code adapted from the following Apache License 2.0
+projects, which do not provide a NOTICE file:
+
+    autoRIFT (https://github.com/nasa-jpl/autoRIFT),
+    Copyright 2019 California Institute of Technology
+      Adapted in: NRB/relative-geolocation/relative_geoloc_autoRIFT_example_Johannesburg.ipynb
+
+    OPERA Cal/Val calval-RTC (https://github.com/OPERA-Cal-Val/calval-RTC)
+      Adapted in: NRB/flattening/flattening_foreslope_backslope_*_OPERA.ipynb
+
+The datasets used by the notebooks are not covered by this notice; see
+DATA_LICENSES.md.

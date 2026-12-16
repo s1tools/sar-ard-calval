@@ -1,0 +1,63 @@
+[project]
+name = "flattening"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+    "eo-products>=1.1.2",
+    "eos-sar>=0.43.0",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "pandas>=3.0.6",
+    "perseo-core>=1.0.0",
+    "pyproj>=3.8.0",
+    "rasterio>=1.5.0",
+    "scipy>=1.18.0",
+    "tqdm>=4.70.1",
+]
+
+[project.optional-dependencies]
+data-access = [
+    "asf-search>=14.0.3",
+    "dem-stitcher>=3.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "mypy>=2.3.1",
+    "nbqa>=1.9.1",
+    "ruff>=0.16.9",
+    "spyder-kernels==3.1.*",
+]
+
+
+[tool.ruff]
+line-length = 88
+extend-include = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = [
+    # defaults
+    "F",
+    "E",
+    # isort
+    "I001",
+]
+ignore = [
+    "E741",  # Ambiguous variable name
+    # line too long; ruff will still format what it can anyway
+    # so this mostly to avoid triggers on comments
+    "E501",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["E402"]  # it's OK if imports are not at the top of the file for notebooks
+
+[tool.mypy]
+install_types = true
+ignore_missing_imports = true
+check_untyped_defs = true
+allow_redefinition = true
+pretty = true
+python_version = "3.12"
